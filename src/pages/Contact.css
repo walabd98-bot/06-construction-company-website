@@ -1,0 +1,38 @@
+@import './Quote.css';
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+  align-items: start;
+}
+@media (min-width: 950px) {
+  .contact-grid { grid-template-columns: 1fr 1.4fr; gap: var(--space-6); }
+}
+
+.contact-info { display: flex; flex-direction: column; gap: var(--space-3); }
+.contact-info-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+}
+.contact-info-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.contact-info-value { display: block; font-weight: 700; }
+.contact-map { border-radius: var(--radius-md); overflow: hidden; margin-top: var(--space-1); }
+.contact-map img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+
+.contact-form-wrap { padding: var(--space-4); }

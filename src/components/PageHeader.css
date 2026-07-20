@@ -1,0 +1,38 @@
+.page-header {
+  position: relative;
+  background-color: var(--color-primary);
+  background-size: cover;
+  background-position: center;
+  padding-block: var(--space-7) var(--space-6);
+  color: var(--color-white);
+  overflow: hidden;
+}
+
+.page-header-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.page-header-title {
+  color: var(--color-white);
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  font-weight: 800;
+  max-width: 780px;
+}
+
+.page-header-desc {
+  margin-top: var(--space-2);
+  color: rgba(248, 250, 252, 0.75);
+  font-size: 1.08rem;
+  max-width: 620px;
+  line-height: 1.9;
+}
+
+.page-header-baseline {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-secondary), transparent 70%);
+}

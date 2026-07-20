@@ -1,0 +1,46 @@
+:root {
+  /* Brand palette */
+  --color-primary: #0F172A;
+  --color-primary-light: #1E293B;
+  --color-primary-soft: #334155;
+  --color-secondary: #D4A017;
+  --color-secondary-light: #E8BE49;
+  --color-secondary-soft: #F5E4B8;
+  --color-accent: #2563EB;
+  --color-bg: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-text: #111827;
+  --color-muted: #5B6472;
+  --color-white: #FFFFFF;
+  --color-border: #E2E8F0;
+
+  /* Typography */
+  --font-display: 'Cairo', 'Segoe UI', sans-serif;
+  --font-body: 'Tajawal', 'Segoe UI', sans-serif;
+
+  /* Spacing scale */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4.5rem;
+  --space-7: 7rem;
+
+  /* Layout */
+  --container-width: 1280px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 0.25s;
+  --dur-mid: 0.6s;
+  --dur-slow: 1s;
+
+  /* Shadow */
+  --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.12);
+  --shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.18);
+}
